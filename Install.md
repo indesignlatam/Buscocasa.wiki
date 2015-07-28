@@ -6,10 +6,10 @@ sudo chown -R user buscocasa
 ```
 * Set www-data folders owner
 ```
-chown -R www-data:www-data storage
-chown -R www-data:www-data public/images/temp
-chown -R www-data:www-data public/images/listings/full
-chown -R www-data:www-data public/images/users
+sudo chown -R www-data:www-data storage
+sudo chown -R www-data:www-data public/images/temp
+sudo chown -R www-data:www-data public/images/listings/full
+sudo chown -R www-data:www-data public/images/users
 ```
 * Set permissions for assets
 ```
